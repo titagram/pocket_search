@@ -1,0 +1,6 @@
+﻿Initializing engine components...
+Error: request error: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base
+System.Management.Automation.RemoteException
+Caused by:
+    0: Bad URL: failed to parse URL: RelativeUrlWithoutBase: relative URL without a base
+    1: relative URL without a base
